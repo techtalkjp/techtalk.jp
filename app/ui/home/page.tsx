@@ -43,8 +43,10 @@ function homeSeo({ locale }: I18n): Seo {
         : 'TechTalk, Inc. works directly with business owners to take new businesses from the first idea to a working first version, and develops and operates Artifact Share.',
       address: {
         '@type': 'PostalAddress',
+        streetAddress: '日本橋室町1-11-12 日本橋水野ビル7階',
         addressLocality: '中央区',
         addressRegion: '東京都',
+        postalCode: '103-0022',
         addressCountry: 'JP',
       },
       contactPoint: {
