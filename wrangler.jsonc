@@ -2,7 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "techtalkjp",
   "main": "./worker.ts",
-  "compatibility_date": "2026-09-01",
+  "compatibility_date": "2026-12-08",
   "compatibility_flags": ["nodejs_compat"],
   // esbuild の keepNames を切る。既定の true だと関数を作るたびに __name() が走り、
   // 描画のたびに関数を作る remix/component では 1 リクエストあたり 0.2〜0.5ms 遅くなる。
