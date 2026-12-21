@@ -11,6 +11,7 @@ This file provides guidance to coding agents (Claude Code, Codex など) when wo
 - `pnpm test` - `remix test`（`test/**/*.test.{ts,tsx}`）
 - `pnpm typecheck` / `pnpm lint` / `pnpm format` / `pnpm format:fix`
 - `pnpm validate` - `fonts:ensure` のあと、format, lint, typecheck, test, fonts:check を並列実行
+- `pnpm exec cf <command>` - Cloudflare の API 全体を扱う CLI（`cf`）。`cf cli search "<やりたいこと>"` でコマンドを探し、`cf observability tail --worker techtalkjp` で本番のログを見る。ログインは wrangler と別で、`pnpm exec cf auth login` を自分で実行する。dev とデプロイは wrangler のまま（`cf migrate` が Remix のプロジェクトにまだ対応していない）
 - `pnpm typegen` - `worker-configuration.d.ts` を再生成（secrets は使っていないので、手元の `.env` は読ませない）
 
 変更後は必ず `pnpm validate` を通す。
