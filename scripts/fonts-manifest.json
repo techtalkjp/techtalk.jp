@@ -7,7 +7,7 @@
     "app/controllers/home.tsx": "81bbe9c9174966651643a02476f1a8e7dfcda471bad1d5dc518aa17ef1ece473",
     "app/controllers/not-found.tsx": "845f7330a4e6a7fbece378e9e143df65b61afe0f1021bcb30dcfa6f673766a72",
     "app/controllers/privacy.tsx": "24e39ec5bb76fcaf1704e2cc2dffdbbcd8ba3042fdf5e35c55f59e7d1bd3e9b9",
-    "app/i18n/en.json": "0db7c4cb65547418c81d5de3bf6a8ce2e6d933881111bdef2b1a716db7e8ba8b",
+    "app/i18n/en.json": "575b4892e7cf571cb9a5790e0c592f0369abccf80aa721cc8f6649249bcb2bb0",
     "app/i18n/index.ts": "2137cf01f80b0651233af632899763997a8040095a719378b6cf30bdc60aaf96",
     "app/i18n/provider.tsx": "b884d59799e153f24d0611b65f534bec9264fb55235d8738fda459d26b06a00d",
     "app/islands/events.ts": "f0fe49b9e5f9162d96969829f21c834bcd68e5c82a79612f606945476258f7a2",
@@ -22,10 +22,10 @@
     "app/ui/global-styles.ts": "ff3460e222c372bf16679d9651d7283ec84505eac227e7ff573ada61760f1c84",
     "app/ui/home/approach.tsx": "a85aa40e9e1694bace59855cb573096387994d5bf0d40d9c98b94cb19430c65f",
     "app/ui/home/cases.tsx": "66b5ad8b8d11d290db41ed121b7780b4e6567e2fe1e7e855929b280983baff1d",
-    "app/ui/home/company.tsx": "06791f3ff73b04104abcbaee47c5838ef6d2f66949c77e1ad247b107819e4761",
+    "app/ui/home/company.tsx": "06cd7734799121a26834826b6c3261807707d1f667e571914f87c9babc18f817",
     "app/ui/home/contact.tsx": "f69390b45c3f18dba7a5b8bba7662eb79adee337ffeb5983bcf8e57ed64621c6",
     "app/ui/home/hero.tsx": "34e47d93d098bf388cbbd4102d771462d0b24ab2a557481f635451c446781d96",
-    "app/ui/home/page.tsx": "e2019d6cd04e0a5330e41fcda7a62a5960fee0d083c563efe0e61b03594f7635",
+    "app/ui/home/page.tsx": "9be92555386335570af19df0991521aafbc2a54b197c1dced3d88865d42f14ef",
     "app/ui/home/product-preview.tsx": "a5fc3a458ad0e7bbe45d38697f67528a6b061479f23012eee6618ddd81ffa673",
     "app/ui/home/profile.tsx": "6394375125ab8fe3966a9c63c5c75a23ed7952f3dccc372779e1a0b1463dd009",
     "app/ui/icons.tsx": "48faca4355bafbf070d359f3d91d7ed4e208ff516ff8ddb47a34fbb450fce0dd",
@@ -38,8 +38,8 @@
     "app/ui/styles.ts": "7fd39bdab9712e6c6a6ab2ad3107b68f90fa16f0c0ea3c2b0b54d99158b33a9c"
   },
   "fonts": {
-    "line-seed-jp-400-90173febb40a.woff2": "90173febb40a9f5cf20d442c0e68ebc157c817c7cfaab0fe362296ada3ccffde",
-    "line-seed-jp-700-7401660efd55.woff2": "7401660efd55d2c5c9cc9440d17633c1e89baa82a866bbefb1ea185c80951a7d",
+    "line-seed-jp-400-182d6d7e101a.woff2": "182d6d7e101ae2268f41a88bf6a71ace8ca631b65e2cf22898a543e27e14ce5a",
+    "line-seed-jp-700-47b52494dac6.woff2": "47b52494dac6d0457d11097700c0a8ce85e2b10916eece1e126065484bf5098b",
     "line-seed-jp-800-15ce895e04a3.woff2": "15ce895e04a3a3d26a95eb0b59b12db46aafb95063b2b585d81ba049476d2bf9"
   }
 }
