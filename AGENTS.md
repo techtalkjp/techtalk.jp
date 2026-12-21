@@ -30,6 +30,7 @@ Remix 3（`remix@3.2.0`）を Cloudflare Workers で動かしている。React �
 
 ## 決まりごと
 
+- push は main に直接行う。ブランチと PR は、頼まれたときだけ作る。main への push で本番にデプロイされるので、push の前に `pnpm validate` を通す
 - 見た目を変えるときは `DESIGN.md`（トークン、部品、やらないこと）に従う。誰に何を伝えるサイトか、出してよい実績は何かは `PRODUCT.md` にある
 - ブラウザ用 JS は esbuild で `public/js/entry.js` 1 本にまとめる（デプロイ前後で古いページと新しいチャンクが混ざらないように）。`remix/assets` は Node 専用なので使わない
 - 問い合わせはフォームで受けない（営業ツールの送信ばかりになったため閉じた）。トップの問い合わせのセクションから、代表の Facebook へ Messenger（`MESSENGER_URL`、`app/config.ts`）で送ってもらう。POST を受けるルートを足さない
